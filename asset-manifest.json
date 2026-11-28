@@ -1,10 +1,10 @@
 {
   "files": {
     "main.css": "/E-Commerce/static/css/main.24a00dc1.css",
-    "main.js": "/E-Commerce/static/js/main.24694fab.js",
-    "static/js/767.d88c4856.chunk.js": "/E-Commerce/static/js/767.d88c4856.chunk.js",
-    "static/js/207.87cca0d6.chunk.js": "/E-Commerce/static/js/207.87cca0d6.chunk.js",
-    "static/js/682.6601cd43.chunk.js": "/E-Commerce/static/js/682.6601cd43.chunk.js",
+    "main.js": "/E-Commerce/static/js/main.0bcd950e.js",
+    "static/js/423.dbd4c7de.chunk.js": "/E-Commerce/static/js/423.dbd4c7de.chunk.js",
+    "static/js/207.8cad9a1e.chunk.js": "/E-Commerce/static/js/207.8cad9a1e.chunk.js",
+    "static/js/682.c2e31025.chunk.js": "/E-Commerce/static/js/682.c2e31025.chunk.js",
     "static/js/447.6ed4d46d.chunk.js": "/E-Commerce/static/js/447.6ed4d46d.chunk.js",
     "static/js/122.509789ab.chunk.js": "/E-Commerce/static/js/122.509789ab.chunk.js",
     "static/js/248.570da79f.chunk.js": "/E-Commerce/static/js/248.570da79f.chunk.js",
@@ -12,10 +12,10 @@
     "static/js/453.9e3c286b.chunk.js": "/E-Commerce/static/js/453.9e3c286b.chunk.js",
     "index.html": "/E-Commerce/index.html",
     "main.24a00dc1.css.map": "/E-Commerce/static/css/main.24a00dc1.css.map",
-    "main.24694fab.js.map": "/E-Commerce/static/js/main.24694fab.js.map",
-    "767.d88c4856.chunk.js.map": "/E-Commerce/static/js/767.d88c4856.chunk.js.map",
-    "207.87cca0d6.chunk.js.map": "/E-Commerce/static/js/207.87cca0d6.chunk.js.map",
-    "682.6601cd43.chunk.js.map": "/E-Commerce/static/js/682.6601cd43.chunk.js.map",
+    "main.0bcd950e.js.map": "/E-Commerce/static/js/main.0bcd950e.js.map",
+    "423.dbd4c7de.chunk.js.map": "/E-Commerce/static/js/423.dbd4c7de.chunk.js.map",
+    "207.8cad9a1e.chunk.js.map": "/E-Commerce/static/js/207.8cad9a1e.chunk.js.map",
+    "682.c2e31025.chunk.js.map": "/E-Commerce/static/js/682.c2e31025.chunk.js.map",
     "447.6ed4d46d.chunk.js.map": "/E-Commerce/static/js/447.6ed4d46d.chunk.js.map",
     "122.509789ab.chunk.js.map": "/E-Commerce/static/js/122.509789ab.chunk.js.map",
     "248.570da79f.chunk.js.map": "/E-Commerce/static/js/248.570da79f.chunk.js.map",
@@ -24,6 +24,6 @@
   },
   "entrypoints": [
     "static/css/main.24a00dc1.css",
-    "static/js/main.24694fab.js"
+    "static/js/main.0bcd950e.js"
   ]
 }
