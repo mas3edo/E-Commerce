@@ -83,7 +83,7 @@ function SignupForm() {
 
         .left-section {
           flex: 1.2;
-          background: #e5f6ff;
+          background: #fdeaea;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -147,7 +147,7 @@ function SignupForm() {
         }
 
         .create-btn:hover {
-          background-color: #c62828;
+          background-color: #DB4444;
         }
 
         .google-btn {
@@ -232,7 +232,7 @@ function SignupForm() {
           transition: background 0.3s;
         }
         .popup button:hover {
-          background: #c62828;
+          background: #DB4444;
         }
       `}
       </style>

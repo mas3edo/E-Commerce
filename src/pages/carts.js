@@ -49,12 +49,12 @@ function Carts() {
               height="32"
               rx="8"
               fill="#fff"
-              stroke="#1976d2"
+              stroke="#DB4444"
               strokeWidth="2"
             />
-            <rect x="44" y="62" width="8" height="8" rx="2" fill="#1976d2" />
-            <rect x="68" y="62" width="8" height="8" rx="2" fill="#1976d2" />
-            <rect x="56" y="62" width="8" height="8" rx="2" fill="#1976d2" />
+            <rect x="44" y="62" width="8" height="8" rx="2" fill="#DB4444" />
+            <rect x="68" y="62" width="8" height="8" rx="2" fill="#DB4444" />
+            <rect x="56" y="62" width="8" height="8" rx="2" fill="#DB4444" />
           </svg>
         </div>
         <h2>Your cart is empty</h2>
@@ -83,7 +83,7 @@ function Carts() {
             margin: 0;
             font-weight: 700;
             font-size: 2rem;
-            color: #1976d2;
+            color: #DB4444;
           }
           .cart-empty-modern p {
             color: #888;
@@ -97,7 +97,7 @@ function Carts() {
             font-size: 1.08rem;
             font-weight: 700;
             border-radius: 10px;
-            background: linear-gradient(90deg, #1976d2 60%, #1565c0 100%);
+            background: linear-gradient(90deg, #DB4444 60%, #B03A3A 100%);
             color: #fff;
             text-decoration: none;
             display: inline-block;
@@ -105,7 +105,7 @@ function Carts() {
             transition: background 0.22s, box-shadow 0.22s, transform 0.18s;
           }
           .cart-empty-shop-btn:hover {
-            background: linear-gradient(90deg, #1565c0 60%, #1976d2 100%);
+            background: linear-gradient(90deg, #B03A3A 60%, #DB4444 100%);
           }
         `}</style>
       </div>
@@ -199,8 +199,8 @@ function Carts() {
       <style>{`
         .back-to-shop-btn {
           background: #fff;
-          color: #1976d2;
-          border: 2px solid #1976d2;
+          color: #DB4444;
+          border: 2px solid #DB4444;
           border-radius: 10px;
           padding: 14px 38px;
           font-weight: 700;
@@ -210,9 +210,9 @@ function Carts() {
           display: inline-block;
         }
         .back-to-shop-btn:hover {
-          background: #1976d2;
+          background: #DB4444;
           color: #fff;
-          border: 2px solid #1976d2;
+          border: 2px solid #DB4444;
           transform: translateY(-2px) scale(1.04);
         }
         @media (max-width: 900px) {
@@ -398,7 +398,7 @@ function Carts() {
           margin: 0;
           font-weight: 700;
           font-size: 2rem;
-          color: #1976d2;
+          color: #DB4444;
         }
         .cart-empty-modern p {
           color: #888;
@@ -411,7 +411,7 @@ function Carts() {
           font-size: 1.08rem;
           font-weight: 700;
           border-radius: 10px;
-          background: linear-gradient(90deg, #1976d2 60%, #1565c0 100%);
+          background: linear-gradient(90deg, #DB4444 60%, #B03A3A 100%);
           color: #fff;
           text-decoration: none;
           display: inline-block;
@@ -419,7 +419,7 @@ function Carts() {
           transition: background 0.22s, box-shadow 0.22s, transform 0.18s;
         }
         .cart-empty-shop-btn:hover {
-          background: linear-gradient(90deg, #1565c0 60%, #1976d2 100%);
+          background: linear-gradient(90deg, #B03A3A 60%, #DB4444 100%);
         }
         .back-to-shop-btn {
           display: flex;
@@ -427,7 +427,7 @@ function Carts() {
           padding: 10px 28px;
           font-size: 1.08rem;
           font-weight: 600;
-          color: #1976d2;
+          color: #DB4444;
           background: #e3f2fd;
           border-radius: 22px;
           text-decoration: none;
@@ -437,7 +437,7 @@ function Carts() {
           margin-bottom: 0;
         }
         .back-to-shop-btn:hover {
-          background: #1976d2;
+          background: #DB4444;
           color: #fff;
         }
         /* Responsive */

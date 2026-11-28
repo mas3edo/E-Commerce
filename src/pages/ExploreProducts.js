@@ -114,7 +114,7 @@ function ExploreProducts() {
         }
         .explore-products-cart-btn {
           width: 100%;
-          background: linear-gradient(90deg, #1976d2 60%, #2196f3 100%);
+          background: linear-gradient(90deg, #DB4444 60%, #E05555 100%);
           color: #fff;
           border: none;
           border-radius: 8px;
@@ -126,7 +126,7 @@ function ExploreProducts() {
           transition: background 0.18s, transform 0.13s;
         }
         .explore-products-cart-btn:hover {
-          background: linear-gradient(90deg, #1565c0 60%, #1976d2 100%);
+          background: linear-gradient(90deg, #B03A3A 60%, #DB4444 100%);
           transform: translateY(-2px) scale(1.04);
         }
         .explore-products-viewall {

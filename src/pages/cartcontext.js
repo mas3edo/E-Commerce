@@ -31,6 +31,8 @@ export default function CartProvider({ children }) {
           price: p.price,
           description: p.description,
           category: { name: p.category },
+          stock: p.stock,
+          rating: p.rating,
           images:
             Array.isArray(p.images) && p.images.length > 0
               ? p.images

@@ -221,7 +221,7 @@ function AllProducts() {
         .flash-minimal-cart {
           width: 100%;
           margin-top: 10px;
-          background: linear-gradient(90deg, #1976d2 60%, #2196f3 100%);
+          background: linear-gradient(90deg, #DB4444 60%, #E05555 100%);
           color: #fff;
           border: none;
           border-radius: 8px;
@@ -237,7 +237,7 @@ function AllProducts() {
           transition: background 0.18s, transform 0.13s;
         }
         .flash-minimal-cart:hover {
-          background: linear-gradient(90deg, #1565c0 60%, #1976d2 100%);
+          background: linear-gradient(90deg, #B03A3A 60%, #DB4444 100%);
           transform: translateY(-2px) scale(1.04);
         }
         .all-products-header-row {
@@ -269,7 +269,7 @@ function AllProducts() {
           padding: 10px 28px;
           font-size: 1.08rem;
           font-weight: 600;
-          color: #1976d2;
+          color: #DB4444;
           background: #e3f2fd;
           border-radius: 22px;
           text-decoration: none;
@@ -279,7 +279,7 @@ function AllProducts() {
           margin-bottom: 0;
         }
         .back-to-shop-btn:hover {
-          background: #1976d2;
+          background: #DB4444;
           color: #fff;
         }
       `}</style>

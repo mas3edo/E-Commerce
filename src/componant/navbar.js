@@ -186,8 +186,11 @@ function Navbar() {
               <Link onClick={() => setShowProfileMenu(false)} to="/profile">
                 👤 Manage My Account
               </Link>
-              <Link onClick={() => setShowProfileMenu(false)} to="/cart">
-                📦 My Order
+              <Link onClick={() => setShowProfileMenu(false)} to="/profile">
+                📦 My Orders
+              </Link>
+              <Link onClick={() => setShowProfileMenu(false)} to="/dashboard">
+                📊 Dashboard
               </Link>
               <Link
                 onClick={() => setShowProfileMenu(false)}
@@ -301,9 +304,9 @@ function Navbar() {
           background: linear-gradient(135deg, #ffeaea 0%, #fff 100%);
         }
         .cart-link .circle-badge {
-          color: #1976d2;
+          color: #DB4444;
           border-color: #fff;
-          background: linear-gradient(135deg, #e3f2fd 0%, #fff 100%);
+          background: linear-gradient(135deg, #ffeaea 0%, #fff 100%);
         }
         @keyframes badge-pop {
           0% { transform: scale(0.7); }
@@ -341,7 +344,7 @@ function Navbar() {
           font-weight: 800;
           font-size: 26px;
           letter-spacing: 1px;
-          color: #6b4c8d;
+          color: #DB4444;
         }
         .links {
           display: flex;
@@ -349,7 +352,7 @@ function Navbar() {
         }
         .links a {
           text-decoration: none;
-          color: #222;
+          color: #DB4444;
           font-size: 17px;
           position: relative;
           padding-bottom: 4px;
@@ -359,8 +362,8 @@ function Navbar() {
         }
         .links a.active,
         .links a:hover {
-          background: #f3e9ff;
-          color: #6b4c8d;
+          background: #fdeaea;
+          color: #DB4444;
         }
         .links a.active::after {
           content: "";
@@ -369,7 +372,7 @@ function Navbar() {
           bottom: 0;
           width: 100%;
           height: 2px;
-          background: #6b4c8d;
+          background: #DB4444;
           border-radius: 2px;
         }
         .actions {
@@ -397,7 +400,7 @@ function Navbar() {
           color: #222;
         }
         .icon-link {
-          color: #6b4c8d;
+          color: #DB4444;
           text-decoration: none;
           display: flex;
           align-items: center;
@@ -412,7 +415,7 @@ function Navbar() {
         }
         .icon-link:hover,
         .icon-link.active {
-          background: #6b4c8d;
+          background: #DB4444;
           color: #fff;
         }
         .burger {
@@ -420,7 +423,7 @@ function Navbar() {
           background: none;
           border: none;
           cursor: pointer;
-          color: #6b4c8d;
+          color: #DB4444;
         }
         .mobile-search-overlay {
           position: absolute;
@@ -446,7 +449,7 @@ function Navbar() {
           background: none;
           border: none;
           cursor: pointer;
-          color: #6b4c8d;
+          color: #DB4444;
         }
         .profile-dropdown-wrapper {
           position: relative;
@@ -455,7 +458,7 @@ function Navbar() {
           position: absolute;
           top: 42px;
           right: 0;
-          background: linear-gradient(to bottom right, #6b4c8d, #2c2c2c);
+          background: linear-gradient(to bottom right, #DB4444, #2c2c2c);
           color: white;
           border-radius: 10px;
           box-shadow: 0 4px 16px rgba(0,0,0,0.18);
@@ -525,7 +528,7 @@ function Navbar() {
           border-bottom: 1px solid #f3f4f6;
         }
         .search-results a:hover {
-          background: #f3e9ff;
+          background: #fdeaea;
         }
         .search-resultsmobile {
           top: 60px;
@@ -562,7 +565,7 @@ function Navbar() {
           border-bottom: 1px solid #f3f4f6;
         }
         .search-resultsmobile2 a:hover {
-          background: #f3e9ff;
+          background: #fdeaea;
         }
         .no-results {
           position: absolute;

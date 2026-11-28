@@ -95,8 +95,8 @@ function Wishlist() {
         <style>{`
             .back-to-shop-btn {
               background: #fff;
-              color: #1976d2;
-              border: 2px solid #1976d2;
+              color: #DB4444;
+              border: 2px solid #DB4444;
               border-radius: 10px;
               padding: 14px 38px;
               font-weight: 700;
@@ -106,9 +106,9 @@ function Wishlist() {
               display: inline-block;
             }
             .back-to-shop-btn:hover {
-              background: #1976d2;
+              background: #DB4444;
               color: #fff;
-              border: 2px solid #1976d2;
+              border: 2px solid #DB4444;
               transform: translateY(-2px) scale(1.04);
             }
             @media (max-width: 900px) {
@@ -129,7 +129,7 @@ function Wishlist() {
           display: inline-flex;
           align-items: center;
           background: #f5f5f5;
-          color: #1976d2;
+          color: #DB4444;
           border: none;
           border-radius: 8px;
           padding: 8px 18px;
@@ -141,7 +141,7 @@ function Wishlist() {
         }
         .wishlist-back-btn:hover {
           background: #e3f2fd;
-          color: #1565c0;
+          color: #B03A3A;
         }
         .wishlist-redesign-bg {
           min-height: 100vh;
@@ -203,7 +203,7 @@ function Wishlist() {
           font-size: 1.13rem;
           font-weight: 700;
           border-radius: 12px;
-          background: linear-gradient(90deg, #1976d2 60%, #1565c0 100%);
+          background: linear-gradient(90deg, #DB4444 60%, #B03A3A 100%);
           color: #fff;
           text-decoration: none;
           display: inline-block;
@@ -211,7 +211,7 @@ function Wishlist() {
           transition: background 0.22s, box-shadow 0.22s, transform 0.18s;
         }
         .wishlist-shop-btn:hover {
-          background: linear-gradient(90deg, #1565c0 60%, #1976d2 100%);
+          background: linear-gradient(90deg, #B03A3A 60%, #DB4444 100%);
           color: #fff;
           box-shadow: 0 10px 32px rgba(25, 118, 210, 0.18);
           transform: translateY(-2px) scale(1.04);
@@ -279,7 +279,7 @@ function Wishlist() {
           margin-top: 8px;
         }
         .wishlist-redesign-add {
-          background: linear-gradient(90deg, #1976d2 60%, #1565c0 100%);
+          background: linear-gradient(90deg, #DB4444 60%, #B03A3A 100%);
           color: #fff;
           border: none;
           border-radius: 8px;
@@ -294,7 +294,7 @@ function Wishlist() {
           align-items: center;
         }
         .wishlist-redesign-add:hover {
-          background: linear-gradient(90deg, #1565c0 60%, #1976d2 100%);
+          background: linear-gradient(90deg, #B03A3A 60%, #DB4444 100%);
           box-shadow: 0 6px 18px rgba(25, 118, 210, 0.18);
           transform: scale(1.045);
         }
