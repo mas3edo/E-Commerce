@@ -35,7 +35,7 @@ function ExploreProducts() {
       <div className="bestselling-header-modern">
         <div className="bestselling-header-left">
           <span className="bestselling-header-label">This Month</span>
-          <h2 className="bestselling-header-title">Our Courses</h2>
+          <h2 className="bestselling-header-title">Explore Our Products</h2>
         </div>
         <Link to="/products" className="bestselling-header-viewall">
           View All

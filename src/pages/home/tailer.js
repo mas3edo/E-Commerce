@@ -6,8 +6,8 @@ function Tailer() {
       {/* Image always on top, text always below, for all screens */}
       <div className="tailer-hero-right">
         <img
-          src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=600&q=80"
-          alt="Music Experience"
+          src={process.env.PUBLIC_URL + "/promo-speaker.jpg"}
+          alt="Speaker promo"
           className="tailer-hero-img"
         />
       </div>
@@ -36,7 +36,7 @@ function Tailer() {
             <span className="tailer-hero-count-label">Seconds</span>
           </div>
         </div>
-        <button className="tailer-hero-btn">Buy Now!</button>
+        <button className="tailer-hero-btn">Buy Now</button>
       </div>
       <style>{`
 						.tailer-hero {
@@ -63,7 +63,7 @@ function Tailer() {
 							text-align: center;
 						}
 				.tailer-hero-category {
-					color: #00ff5a;
+					color: #ff6b6b;
 					font-size: 1.25rem;
 					font-weight: 600;
 					margin-bottom: 12px;
@@ -102,7 +102,7 @@ function Tailer() {
 				}
 				.tailer-hero-btn {
 					margin-top: 12px;
-					background: #00ff5a;
+					background: #db4444;
 					color: #111;
 					border: none;
 					border-radius: 10px;
@@ -114,7 +114,7 @@ function Tailer() {
 					transition: background 0.18s, color 0.18s;
 				}
 				.tailer-hero-btn:hover {
-					background: #00d94c;
+					background: #b03a3a;
 					color: #fff;
 				}
 						.tailer-hero-right {
