@@ -70,8 +70,10 @@ function Checkout() {
       ),
     [cartItems]
   );
-  const discount = appliedCoupon ? subtotal * appliedCoupon.rate : 0;
-  const total = Math.max(0, subtotal - discount);
+  const discount = appliedCoupon
+    ? Math.round(subtotal * appliedCoupon.rate * 100) / 100
+    : 0;
+  const total = Math.max(0, Math.round((subtotal - discount) * 100) / 100);
 
   function setField(key, value) {
     setBilling((b) => ({ ...b, [key]: value }));
