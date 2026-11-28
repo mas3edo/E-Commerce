@@ -120,7 +120,7 @@ const ContactUs = () => {
               <p style={{ margin: "0 0 6px 0", color: "#888" }}>
                 We are available 24/7, 7 days a week.
               </p>
-              <p style={{ margin: 0, color: "#888" }}>Phone: +8801611112222</p>
+              <p style={{ margin: 0, color: "#888" }}>Phone: +20 100 000 0000</p>
             </div>
             <div className="contact-info-box p-4">
               <div
@@ -139,9 +139,9 @@ const ContactUs = () => {
                 Fill out our form and we will contact you within 24 hours.
               </p>
               <p style={{ margin: "0 0 4px 0", color: "#888" }}>
-                customer@exclusive.com
+                support@exclusive.store
               </p>
-              <p style={{ margin: 0, color: "#888" }}>support@exclusive.com</p>
+              <p style={{ margin: 0, color: "#888" }}>care@exclusive.store</p>
             </div>
           </div>
           {/* Form */}

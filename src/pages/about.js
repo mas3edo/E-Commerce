@@ -22,16 +22,16 @@ const About = () => {
         >
           <h2 className="about-section-title">Our Story</h2>
           <p style={{ color: "#888", marginBottom: "0.7rem" }}>
-            Launched in 2015, Exclusive is South Asia’s premier online shopping
-            marketplace with an active presence in Bangladesh. Supported by a
-            wide range of tailored marketing, data and service solutions,
-            Exclusive has 10.5k sellers and 200 brands and serves 5 million+
-            customers across the region.
+            Launched in 2025, Exclusive is Egypt's homegrown online shopping
+            destination, built in Cairo for shoppers across the region.
+            Supported by a wide range of tailored marketing, data and service
+            solutions, Exclusive brings together 10.5k sellers and 200 brands
+            and serves 5 million+ customers.
           </p>
           <p style={{ color: "#888" }}>
-            Exclusive has more than 1 Million products to offer, growing at a
-            very fast rate. Exclusive offers a diverse assortment in categories
-            ranging from consumer...
+            Exclusive offers a diverse assortment across electronics,
+            fashion, home and beauty, with free delivery on every order,
+            member-only flash sales and a 30-day money-back guarantee.
           </p>
         </div>
         <div
@@ -193,6 +193,9 @@ const About = () => {
 .about-stat-label {
   font-size: 1rem;
   color: #888;
+}
+.about-stat-card.bg-danger .about-stat-label {
+  color: rgba(255, 255, 255, 0.85);
 }
 
 .about-team {
