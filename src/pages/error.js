@@ -32,7 +32,7 @@ function NotFound() {
           font-size: 4rem;
           font-weight: 700;
           margin-bottom: 12px;
-          color: #e53935;
+          color: #DB4444;
           text-align: center;
         }
         .error-desc {
@@ -42,7 +42,7 @@ function NotFound() {
           text-align: center;
         }
         .error-home-btn {
-          background: #e53935;
+          background: #DB4444;
           color: #fff;
           border: none;
           border-radius: 6px;

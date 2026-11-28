@@ -56,7 +56,7 @@ function ExploreProducts() {
         .explore-products-title {
           font-size: 2rem;
           font-weight: 700;
-          color: #e53935;
+          color: #DB4444;
           margin-bottom: 6px;
         }
         .explore-products-subtitle {
@@ -107,7 +107,7 @@ function ExploreProducts() {
           color: #222;
         }
         .explore-products-price {
-          color: #e53935;
+          color: #DB4444;
           font-weight: 700;
           font-size: 1.05rem;
           margin-bottom: 8px;
@@ -135,7 +135,7 @@ function ExploreProducts() {
           margin-top: 18px;
         }
         .explore-products-viewall-btn {
-          background: #e53935;
+          background: #DB4444;
           color: #fff;
           border: none;
           border-radius: 8px;

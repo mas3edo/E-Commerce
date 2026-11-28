@@ -49,8 +49,8 @@ function AllProducts() {
                   >
                     <Heart
                       size={18}
-                      color={isInWishlist ? "#e53935" : "#bbb"}
-                      fill={isInWishlist ? "#e53935" : "none"}
+                      color={isInWishlist ? "#DB4444" : "#bbb"}
+                      fill={isInWishlist ? "#DB4444" : "none"}
                     />
                   </button>
                   <Link
@@ -140,7 +140,7 @@ function AllProducts() {
           position: absolute;
           top: 8px;
           left: 8px;
-          background: #e53935;
+          background: #DB4444;
           color: #fff;
           font-size: 0.98rem;
           font-weight: 700;
@@ -199,7 +199,7 @@ function AllProducts() {
           margin-bottom: 4px;
         }
         .flash-minimal-price {
-          color: #e53935;
+          color: #DB4444;
           font-weight: 700;
           font-size: 1.05rem;
         }

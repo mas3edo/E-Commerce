@@ -48,7 +48,7 @@ function ExploreProducts() {
             icon="mdi:arrow-left"
             width={22}
             height={22}
-            color="#e53935"
+            color="#DB4444"
           />{" "}
         </button>
         <button aria-label="Next" onClick={() => scroll("right")}>
@@ -57,7 +57,7 @@ function ExploreProducts() {
             icon="mdi:arrow-right"
             width={22}
             height={22}
-            color="#e53935"
+            color="#DB4444"
           />{" "}
         </button>
       </div>
@@ -101,8 +101,8 @@ function ExploreProducts() {
                     >
                       <Heart
                         size={18}
-                        color={isInWishlist ? "#e53935" : "#000"}
-                        fill={isInWishlist ? "#e53935" : "none"}
+                        color={isInWishlist ? "#DB4444" : "#000"}
+                        fill={isInWishlist ? "#DB4444" : "none"}
                       />
                     </button>
                     <Link

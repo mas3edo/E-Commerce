@@ -24,9 +24,9 @@ export default function Footer() {
         <div className="footer-col">
           <h4>Support</h4>
           <ul>
-            <li>111 Bijoy sarani, Dhaka, DH 1515, Bangladesh.</li>
-            <li>exclusive@gmail.com</li>
-            <li>+88015-88888-9999</li>
+            <li>15 Market Street, Cairo, Egypt.</li>
+            <li>support@exclusive.store</li>
+            <li>+20 100 000 0000</li>
           </ul>
         </div>
 
@@ -77,7 +77,7 @@ export default function Footer() {
           <p className="small">Save $3 with App New User Only</p>
           <div className="download">
             <img
-              src="https://i.ibb.co/0jGqS3N/qr.png"
+              src={process.env.PUBLIC_URL + "/favicon-brand.png"}
               alt="QR"
               className="qr"
             />
@@ -110,7 +110,7 @@ export default function Footer() {
       </div>
 
       <div className="copyright">
-        <p>© Copyright Rimel 2022. All right reserved</p>
+        <p>© 2026 Exclusive Store. All rights reserved</p>
       </div>
 
       <style>{`

@@ -280,7 +280,7 @@ function Navbar() {
           min-width: 24px;
           height: 24px;
           background: linear-gradient(135deg, #fff 0%, #f7f7f7 100%);
-          color: #e53935;
+          color: #DB4444;
           border-radius: 50%;
           display: flex;
           align-items: center;
@@ -296,7 +296,7 @@ function Navbar() {
           animation: badge-pop 0.35s cubic-bezier(.36,1.56,.64,1) both;
         }
         .wishlist-link .circle-badge {
-          color: #e53935;
+          color: #DB4444;
           border-color: #fff;
           background: linear-gradient(135deg, #ffeaea 0%, #fff 100%);
         }

@@ -91,7 +91,7 @@ function FlashDeals() {
               icon="mdi:arrow-left"
               width={22}
               height={22}
-              color="#e53935"
+              color="#DB4444"
             />
           </button>
           <button aria-label="Next" onClick={() => scroll("right")}>
@@ -99,7 +99,7 @@ function FlashDeals() {
               icon="mdi:arrow-right"
               width={22}
               height={22}
-              color="#e53935"
+              color="#DB4444"
             />
           </button>
         </div>
@@ -138,7 +138,7 @@ function FlashDeals() {
               <div className="flash-minimal-card" key={item.id}>
                 <div className="flash-minimal-img-wrap">
                   <img
-                    src={item.images}
+                    src={Array.isArray(item.images) ? item.images[0] : item.images}
                     alt={item.title}
                     className="flash-minimal-img"
                   />
@@ -155,8 +155,8 @@ function FlashDeals() {
                     >
                       <Heart
                         size={18}
-                        color={isInWishlist ? "#e53935" : "#000"}
-                        fill={isInWishlist ? "#e53935" : "none"}
+                        color={isInWishlist ? "#DB4444" : "#000"}
+                        fill={isInWishlist ? "#DB4444" : "none"}
                       />
                     </button>
                     <Link
@@ -258,7 +258,7 @@ function FlashDeals() {
         .flash-minimal-title {
           font-size: 2rem;
           font-weight: 700;
-          color: #e53935;
+          color: #DB4444;
           letter-spacing: 0.02em;
         }
         .flash-minimal-timer {
@@ -278,7 +278,7 @@ function FlashDeals() {
           width: 36px;
           height: 36px;
           font-size: 1.2rem;
-          color: #e53935;
+          color: #DB4444;
           cursor: pointer;
           margin-left: 8px;
           transition: background 0.18s, color 0.18s;
@@ -372,7 +372,7 @@ function FlashDeals() {
           position: absolute;
           top: 8px;
           left: 8px;
-          background: #e53935;
+          background: #DB4444;
           color: #fff;
           font-size: 0.98rem;
           font-weight: 700;
@@ -429,7 +429,7 @@ function FlashDeals() {
           margin-bottom: 4px;
         }
         .flash-minimal-price {
-          color: #e53935;
+          color: #DB4444;
           font-weight: 700;
           font-size: 1.05rem;
         }
@@ -492,7 +492,7 @@ function FlashDeals() {
           margin-top: 18px;
         }
         .flash-minimal-viewall-btn {
-          background: #e53935;
+          background: #DB4444;
           color: #fff;
           border: none;
           border-radius: 8px;

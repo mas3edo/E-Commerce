@@ -7,7 +7,14 @@ import axios from "axios";
 export const CartContext = createContext();
 
 export default function CartProvider({ children }) {
-  const [cartItems, setCartItems] = useState([]);
+  const [cartItems, setCartItems] = useState(() => {
+    try {
+      const saved = window.localStorage.getItem("cart");
+      return saved ? JSON.parse(saved) : [];
+    } catch {
+      return [];
+    }
+  });
   const [products, setProducts] = useState([]); // Store product data from API
   const [isLoading, setIsLoading] = useState(false);
   const [modalState, setModalState] = useState({ isOpen: false, item: null });
@@ -15,9 +22,21 @@ export default function CartProvider({ children }) {
   useEffect(() => {
     setIsLoading(true);
     axios
-      .get("https://api.escuelajs.co/api/v1/products")
+      .get("https://dummyjson.com/products?limit=100")
       .then((response) => {
-        setProducts(response.data || []); // Save product data
+        // Normalize DummyJSON products to the shape the app expects
+        const items = (response.data?.products || []).map((p) => ({
+          id: p.id,
+          title: p.title,
+          price: p.price,
+          description: p.description,
+          category: { name: p.category },
+          images:
+            Array.isArray(p.images) && p.images.length > 0
+              ? p.images
+              : [p.thumbnail],
+        }));
+        setProducts(items);
         setIsLoading(false);
       })
       .catch((error) => {
@@ -45,6 +64,16 @@ export default function CartProvider({ children }) {
     setModalState({ isOpen: true, item });
   };
 
+  useEffect(() => {
+    try {
+      window.localStorage.setItem("cart", JSON.stringify(cartItems));
+    } catch {
+      // ignore
+    }
+  }, [cartItems]);
+
+  const clearCart = () => setCartItems([]);
+
   const closeModal = () => setModalState({ isOpen: false, item: null });
   const totalPrice = cartItems.reduce(
     (total, item) => total + (item.price || 0) * (item.quantity || 1),
@@ -59,6 +88,7 @@ export default function CartProvider({ children }) {
       value={{
         cartItems,
         setCartItems,
+        clearCart,
         products, // Expose products to consumers
         addToCart,
         isLoading,

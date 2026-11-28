@@ -21,14 +21,14 @@ const slidesData = [
     brandIcon: "ic:baseline-apple",
     series: "iPhone 14 Series",
     title: "Up to 10% off Voucher",
-    image: "https://i.imgur.com/tG2zW1x.png",
+    image: process.env.PUBLIC_URL + "/hero-phone-1.jpg",
   },
   {
     id: 2,
     brandIcon: "simple-icons:samsung",
     series: "Galaxy S23 Ultra",
     title: "Launch Offer Available Now",
-    image: "https://i.imgur.com/k2j2j2H.png",
+    image: process.env.PUBLIC_URL + "/hero-phone-2.jpg",
   },
 ];
 

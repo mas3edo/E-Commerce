@@ -18,6 +18,13 @@ function MenuIcon({ onClick }) {
 function Profile() {
   const [isMobile, setIsMobile] = useState(window.innerWidth < 900);
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [orders] = useState(() => {
+    try {
+      return JSON.parse(window.localStorage.getItem("orders") || "[]");
+    } catch {
+      return [];
+    }
+  });
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth < 900);
     window.addEventListener("resize", handleResize);
@@ -133,8 +140,125 @@ function Profile() {
             </button>
           </div>
         </form>
+        <section className="profile-orders">
+          <h2 className="profile-form-title">My Orders</h2>
+          {orders.length === 0 ? (
+            <p className="profile-orders-empty">
+              No orders yet.{" "}
+              <Link to="/products" className="profile-orders-link">
+                Start shopping
+              </Link>
+            </p>
+          ) : (
+            orders.map((order) => (
+              <div className="profile-order-card" key={order.id}>
+                <div className="profile-order-head">
+                  <div>
+                    <div className="profile-order-id">{order.id}</div>
+                    <div className="profile-order-date">
+                      {new Date(order.date).toLocaleDateString("en-US", {
+                        year: "numeric",
+                        month: "long",
+                        day: "numeric",
+                      })}
+                    </div>
+                  </div>
+                  <span className="profile-order-status">{order.status}</span>
+                </div>
+                <div className="profile-order-items">
+                  {order.items.map((item) => (
+                    <img
+                      key={item.id}
+                      src={item.image}
+                      alt={item.title}
+                      title={item.title}
+                    />
+                  ))}
+                </div>
+                <div className="profile-order-foot">
+                  <span>
+                    {order.items.reduce((n, i) => n + i.quantity, 0)} items
+                  </span>
+                  <span>
+                    {order.payment.method === "card"
+                      ? `Card **${order.payment.last4} (demo)`
+                      : "Cash on delivery"}
+                  </span>
+                  <span className="profile-order-total">
+                    ${order.total.toFixed(2)}
+                  </span>
+                </div>
+              </div>
+            ))
+          )}
+        </section>
       </main>
       <style>{`
+
+        .profile-orders {
+          margin-top: 36px;
+        }
+        .profile-orders-empty {
+          color: #777;
+          font-size: 15px;
+        }
+        .profile-orders-link {
+          color: #DB4444;
+        }
+        .profile-order-card {
+          border: 1px solid #eee;
+          border-radius: 12px;
+          padding: 18px 20px;
+          margin-bottom: 14px;
+          box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+        }
+        .profile-order-head {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          margin-bottom: 12px;
+        }
+        .profile-order-id {
+          font-weight: 700;
+          font-size: 15px;
+        }
+        .profile-order-date {
+          color: #888;
+          font-size: 13px;
+        }
+        .profile-order-status {
+          background: #FFF5F5;
+          color: #DB4444;
+          font-size: 12.5px;
+          font-weight: 600;
+          padding: 4px 12px;
+          border-radius: 20px;
+        }
+        .profile-order-items img {
+          width: 44px;
+          height: 44px;
+          object-fit: contain;
+          background: #f3f4f6;
+          border-radius: 8px;
+          margin-right: 8px;
+        }
+        .profile-order-foot {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 14px;
+          flex-wrap: wrap;
+          border-top: 1px solid #f0f0f0;
+          margin-top: 12px;
+          padding-top: 10px;
+          font-size: 14px;
+          color: #555;
+        }
+        .profile-order-total {
+          font-weight: 700;
+          color: #111;
+          font-size: 15px;
+        }
 										.profile-mobile-categories {
 											display: flex;
 											overflow-x: auto;

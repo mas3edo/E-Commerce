@@ -131,14 +131,14 @@ function LoginForm() {
 
 				.form input:focus {
 					outline: none;
-					border-color: #e53935;
+					border-color: #DB4444;
 					box-shadow: 0 0 0 2px rgba(229,57,53,0.2);
 				}
 
 				.create-btn {
 					width: 100%;
 					padding: 14px;
-					background-color: #e53935;
+					background-color: #DB4444;
 					color: white;
 					border: none;
 					border-radius: 6px;
@@ -185,7 +185,7 @@ function LoginForm() {
 				}
 
 				.login-text a {
-					color: #e53935;
+					color: #DB4444;
 					text-decoration: none;
 					font-weight: bold;
 				}
@@ -224,7 +224,7 @@ function LoginForm() {
 				}
 				.popup button {
 					padding: 8px 16px;
-					background: #e53935;
+					background: #DB4444;
 					color: white;
 					border: none;
 					border-radius: 4px;

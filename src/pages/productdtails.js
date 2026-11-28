@@ -35,7 +35,7 @@ function ProductDetails() {
       <div className="product-details-main">
         <div className="product-image-col">
           <img
-            src={product.images}
+            src={product.images[0]}
             alt={product.title}
             className="product-main-img"
           />
@@ -51,8 +51,8 @@ function ProductDetails() {
             >
               <Heart
                 size={28}
-                color={isInWishlist ? "#e53935" : "#bbb"}
-                fill={isInWishlist ? "#e53935" : "none"}
+                color={isInWishlist ? "#DB4444" : "#bbb"}
+                fill={isInWishlist ? "#DB4444" : "none"}
                 style={{ verticalAlign: "middle" }}
               />
             </button>
@@ -130,7 +130,7 @@ function ProductDetails() {
           margin-bottom: 12px;
         }
         .product-price {
-          color: #e53935;
+          color: #DB4444;
           font-size: 2rem;
           font-weight: 700;
         }

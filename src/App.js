@@ -25,6 +25,7 @@ import Navbar from "./componant/navbar";
 import Footer from "./componant/footer";
 import NotFound from "./pages/error";
 import Checkout from "./pages/checkout";
+import OrderSuccess from "./pages/OrderSuccess";
 // Remove LoadingSpinner import if file does not exist
 import Profile from "./pages/Profile";
 const Home = lazy(() => import("./pages/home"));
@@ -65,6 +66,7 @@ function AppContent() {
           <Route path="*" element={<NotFound />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/checkout" element={<Checkout />} />
+          <Route path="/order-success" element={<OrderSuccess />} />
         </Routes>
       </Suspense>
       <Footer />

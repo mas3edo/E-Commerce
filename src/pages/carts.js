@@ -27,7 +27,7 @@ function Carts() {
     (sum, item) => sum + item.price * item.quantity,
     0
   );
-  const shipping = subtotal > 0 ? 10 : 0;
+  const shipping = 0;
   const total = subtotal + shipping;
 
   if (cartItems.length === 0) {

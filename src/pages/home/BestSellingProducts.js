@@ -69,7 +69,7 @@ function BestSellingProducts() {
                   >
                     <div className="bestselling-img-wrap flash-minimal-img-wrap">
                       <img
-                        src={item.images}
+                        src={Array.isArray(item.images) ? item.images[0] : item.images}
                         alt={item.title}
                         className="flash-minimal-img"
                       />
@@ -88,8 +88,8 @@ function BestSellingProducts() {
                         >
                           <Heart
                             size={18}
-                            color={isInWishlist(item.id) ? "#e53935" : "#000"}
-                            fill={isInWishlist(item.id) ? "#e53935" : "none"}
+                            color={isInWishlist(item.id) ? "#DB4444" : "#000"}
+                            fill={isInWishlist(item.id) ? "#DB4444" : "none"}
                           />
                         </button>
                         <Link
@@ -165,7 +165,7 @@ function BestSellingProducts() {
         }
         .bestselling-header-label {
           background: #f7f8fa;
-          color: #e53935;
+          color: #DB4444;
           font-size: 1.05rem;
           font-weight: 700;
           border-radius: 8px;
@@ -180,7 +180,7 @@ function BestSellingProducts() {
           letter-spacing: 0.01em;
         }
         .bestselling-header-viewall {
-          background: #e53935;
+          background: #DB4444;
           color: #fff;
           border: none;
           border-radius: 7px;
@@ -269,7 +269,7 @@ function BestSellingProducts() {
     width: 36px;
     height: 36px;
     font-size: 1.2rem;
-    color: #e53935;
+    color: #DB4444;
     cursor: pointer;
     transition: background 0.18s, color 0.18s;
     display: flex;
@@ -327,7 +327,7 @@ function BestSellingProducts() {
           position: absolute;
           top: 8px;
           left: 8px;
-          background: #e53935;
+          background: #DB4444;
           color: #fff;
           font-size: 0.98rem;
           font-weight: 700;
@@ -382,7 +382,7 @@ function BestSellingProducts() {
           margin-bottom: 4px;
         }
         .flash-minimal-price {
-          color: #e53935;
+          color: #DB4444;
           font-weight: 700;
           font-size: 1.05rem;
         }
